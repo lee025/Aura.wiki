@@ -4,19 +4,19 @@ Welcome to the Aura wiki!
 Aura is a white noise app designed for relaxation and focus during the day and better sleep at night.  
 
 * MVPS
-     >+ Audio files
-     >+ Controls: 
+     + Audio files
+     + Controls: 
           + play
           + pause
           + stop
           + toggle replay
           + volume control
-     >+ Sleep Timer
-     >+ Change Background
+     + Sleep Timer
+     + Change Background
           + Switch between different CSS styled background
           + Black Screen
 * Technologies
-     >+ Howler JS
+     + Howler JS
 
 * Project Timeline
      >+ Audio Files and Controls
